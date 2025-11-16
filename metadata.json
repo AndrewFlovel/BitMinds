@@ -1,0 +1,5 @@
+{
+  "name": "Influencer Campaign Analysis Dashboard",
+  "description": "An interactive web dashboard to analyze and visualize influencer marketing campaign data. It calculates key performance indicators (KPIs) and allows filtering by platform to gain actionable insights.",
+  "requestFramePermissions": []
+}

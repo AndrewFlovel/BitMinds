@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Takenos | Influencer Campaign Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#8E44AD',
+              'brand-primary-dark': '#4A235A',
+              'brand-secondary': '#B977D6', // For chart
+              'background': '#F4F6F8',
+              'surface': '#FFFFFF',
+              'text-primary': '#4A235A', // Main titles
+              'text-secondary': '#566573', // Subtitles, labels
+              'text-tertiary': '#999999', // Descriptions
+              'success': '#2ECC71',
+              'danger': '#E74C3C',
+              'warning': '#F39C12',
+              // Overriding tailwind defaults for easier application
+              'gray-100': '#F4F6F8', 
+              'gray-200': '#EAECEE', // Borders
+            },
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background text-text-secondary">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
